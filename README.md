@@ -1117,6 +1117,7 @@
 - [![Open-Source Software][oss icon]](https://github.com/nekename/OpenDeck) [OpenDeck](https://github.com/nekename/OpenDeck) - Linux software for the Stream Deck with support for original Elgato Stream Deck plugins.
 - [![Open-Source Software][oss icon]](https://sourceforge.net/projects/minidlna) [ReadyMedia](https://minidlna.sourceforge.net/) - Formerly known as **MiniDLNA**, ReadyMedia is a is a simple, lightweight media server software, with the aim of being fully compliant with DLNA/UPnP-AV clients. The MiniDNLA daemon serves media files (music, pictures, and video) to clients on a network such as smartphones, portable media players, televisions, other computers and some gaming systems.
 - [![Open-Source Software][oss icon]](https://github.com/StreamController/StreamController) [StreamController](https://streamcontroller.core447.com/) - An elegant Linux app for the Elgato Stream Deck with support for plugins.
+- [![Open-Source Software][oss icon]](https://github.com/juracm/throwbeam) [ThrowBeam](https://throwbeam.com) - Wireless AirPlay 2 screen mirroring, virtual display, and lossless audio sender for Linux Wayland and PipeWire.
 
 #### Video Editor
 
