@@ -1076,6 +1076,7 @@
 - [![Open-Source Software][oss icon]](https://invent.kde.org/graphics/gwenview) [Gwenview](https://apps.kde.org/gwenview/) - Simple yet powerful image viewer and management for KDE desktops.
 - [![Open-Source Software][oss icon]](https://github.com/meowtec/Imagine) [Imagine](https://github.com/meowtec/Imagine) - An open source image optimizer that can shrink the size of images with a minimal loss of quality.
 - [![Open-Source Software][oss icon]](https://github.com/immich-app/immich) [immich](https://immich.app/) - High performance self-hosted photo and video management solution.
+- [![Open-Source Software][oss icon]](https://github.com/sundagy/Kadrilux) [Kadrilux](https://github.com/sundagy/Kadrilux/releases) - Open-source alternative to XnView with a thumbnail grid, sortable file table, EXIF inspection and batch renaming.
 - [![Open-Source Software][oss icon]](https://github.com/nomacs/nomacs/tree/master) [nomacs](https://nomacs.org/) - nomacs is an image viewer that is able to view nearly any image format, and has powerful renaming and sorting tools.
 - [![Open-Source Software][oss icon]](https://github.com/peterlevi/ojo) [Ojo](https://github.com/peterlevi/ojo) - A fast and pretty image viewer.
 - [![Open-Source Software][oss icon]](https://github.com/ivandokov/phockup) [Phockup](https://github.com/ivandokov/phockup) - Command line sorting tool to organize photos and videos from your camera in folders by year, month and day.
