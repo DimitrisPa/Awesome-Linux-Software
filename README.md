@@ -705,6 +705,7 @@
 - [![Open-Source Software][oss icon]](https://gitlab.gnome.org/GNOME/evince) [Evince](https://gitlab.gnome.org/GNOME/evince) - Evince is a document viewer for multiple document formats. The goal of evince is to replace the multiple document viewers that exist on the GNOME Desktop with a single simple application.
 - [![Open-Source Software][oss icon]](https://github.com/johnfactotum/foliate) [Foliate](https://johnfactotum.github.io/foliate/) - Foliate is a simple and modern GTK eBook viewer.
 - ![Nonfree][freeware icon] [Foxit](https://www.foxit.com/pdf-reader/) - Foxit Reader 8.0—Award-winning PDF Reader.
+- [![Open-Source Software][oss icon]](https://github.com/HendryAvila/hoofy-reader) [Hoofy Reader](https://github.com/HendryAvila/hoofy-reader) - A native, GPU-accelerated desktop reading studio for PDF, EPUB, MOBI, and Manga with local-first notes, Obsidian vault sync, and spaced repetition.
 - [![Open-Source Software][oss icon]](https://www.willus.com/k2pdfopt/src) [K2pdfopt](https://www.willus.com/k2pdfopt) - K2pdfopt optimizes PDF/DJVU files for mobile e-readers (e.g. the Kindle) and smartphones.
 - [![Open-Source Software][oss icon]](https://codeberg.org/valos/Komikku) [Komikku](https://apps.gnome.org/Komikku/) - Manga reader with support for online and offline reading, automatic downloads, locally stored manga formats (CBZ and CBR formats), and collection organization features.
 - ![Nonfree][freeware icon] [MasterPDF editor](https://code-industry.net/free-pdf-editor/) - Master PDF Editor a convenient and smart PDF editor for Linux.
